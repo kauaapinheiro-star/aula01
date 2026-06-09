@@ -1,0 +1,4 @@
+Crie o nome de 10 pessoas aleatórias:
+Pedro Henrique
+Ana Paula
+...
